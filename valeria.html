@@ -12,26 +12,29 @@
 
 <body>
 
-<header class="header">
-    <nav class="nav container">
-        <a href="index.html" class="brand">
-            <img src="img/logo.png" alt="Logo de Valeria Natucci">
-            <div>
-                <h2>TheGipsyGirl</h2>
-                <span>Valeria Natucci</span>
-            </div>
-        </a>
+<nav class="nav container">
+    <a href="index.html" class="brand">
+        <img src="img/logo.png" alt="Avatar de Valeria Natucci">
+        <div>
+            <h2>TheGypsyGirl</h2>
+            <span>Valeria Natucci</span>
+        </div>
+    </a>
 
-        <ul class="menu">
-            <li><a href="valeria.html">Inicio</a></li>
-            <li><a href="#sobre">Sobre mí</a></li>
-            <li><a href="#skills">Habilidades</a></li>
-            <li><a href="#gustos">Gustos</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-            <li><a href="bitacora.html">Bitácora</a></li>
-        </ul>
-    </nav>
-</header>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+        ☰
+    </button>
+
+    <ul class="menu" id="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre">Sobre mí</a></li>
+        <li><a href="#skills">Habilidades</a></li>
+        <li><a href="#gustos">Gustos</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="bitacora.html">Bitácora</a></li>
+    </ul>
+</nav>
 
 <main>
 
@@ -116,6 +119,53 @@
 
     </div>
 
+</section>
+
+<section class="proyectos container reveal" id="proyectos">
+    <h2>Proyectos</h2>
+
+    <div class="grid-proyectos">
+
+        <article class="carpeta-proyecto">
+            <div class="carpeta-tapa">
+                <span class="pestania">Kotlin · SQLite</span>
+                <h3>Synergy Sport Club</h3>
+            </div>
+
+            <div class="carpeta-contenido">
+                <img src="img/valeria/synergy.png" alt="Logo Synergy Sport Club">
+                <p>App móvil para gestión de socios y actividades deportivas.</p>
+                <a href="PEGAR_LINK_GITHUB_SYNERGY" target="_blank">Ver GitHub</a>
+            </div>
+        </article>
+
+        <article class="carpeta-proyecto">
+            <div class="carpeta-tapa">
+                <span class="pestania">HTML · CSS · JS</span>
+                <h3>Portafolio Personal</h3>
+            </div>
+
+            <div class="carpeta-contenido">
+                <img src="img/valeria/portfolio.png" alt="Logo Portafolio Personal">
+                <p>Portfolio web con diseño moderno, cálido y responsive.</p>
+                <a href="PEGAR_LINK_GITHUB_PORTFOLIO" target="_blank">Ver GitHub</a>
+            </div>
+        </article>
+
+        <article class="carpeta-proyecto">
+            <div class="carpeta-tapa">
+                <span class="pestania">C# · MySQL</span>
+                <h3>Sistema Club Deportivo</h3>
+            </div>
+
+            <div class="carpeta-contenido">
+                <img src="img/valeria/club.png" alt="Logo Sistema Club Deportivo">
+                <p>Sistema de escritorio para socios, pagos y actividades.</p>
+                <a href="PEGAR_LINK_GITHUB_CLUB" target="_blank">Ver GitHub</a>
+            </div>
+        </article>
+
+    </div>
 </section>
 
     <section class="gustos container reveal" id="gustos">
